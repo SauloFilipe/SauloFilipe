@@ -2,7 +2,6 @@
 
 <img width="100%" src="./vagabond-inspired-banner.png" alt="Arte original em tinta, inspirada na atmosfera de Vagabond" />
 <br />
-<sub>Uma jornada de cada vez — no código e fora dele.</sub>
 
 ### Olá! Seja bem-vindo ao meu GitHub 👋
 
