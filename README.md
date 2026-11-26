@@ -5,7 +5,7 @@
 
 ### Olá! Seja bem-vindo ao meu GitHub 👋
 
-Gosto de explorar ideias com tecnologia — de automações em Python a projetos web com JavaScript e SQL.
+Gosto de explorar ideias com tecnologia de automações em Python a projetos web com JavaScript e SQL.
 
 [![Python](https://img.shields.io/badge/Python-automa%C3%A7%C3%A3o-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-projetos%20web-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827)](https://developer.mozilla.org/docs/Web/JavaScript)
@@ -16,23 +16,24 @@ Gosto de explorar ideias com tecnologia — de automações em Python a projetos
 
 ---
 
-## O que curto fazer
+## O que curto fazer?
 
-- ⚙️ Automatizar tarefas com **Python**
-- 🌐 Explorar desenvolvimento **full stack com JavaScript**
-- 🗄️ Trabalhar com **SQL**
-- 🧩 Criar páginas HTML e tirar ideias do papel
+- Automatizar tarefas com **Python**
+- Explorar desenvolvimento **full stack com JavaScript**
+- Trabalhar com **SQL**
+- Criar páginas HTML e tirar ideias do papel
+- Utilizar IA para fazer o **imaterial** se tornar **material**
 
 ## Por aqui
 
-Quero compartilhar meus projetos pessoais neste perfil à medida que eles forem ficando prontos para publicação. 🚀
+Quero compartilhar meus projetos pessoais neste perfil à medida que eles forem ficando prontos para publicação.
 
 ## Fora do código
 
-Curto mangás como **JoJo's Bizarre Adventure** e **Vagabond**, além de ficção científica, romance, filmes e séries. 🎬📚
+Curto mangás como **JoJo's Bizarre Adventure** e **Vagabond**, além de ficção científica, romance, filmes e séries.
 
 <div align="center">
-<sub>Aprendendo, experimentando e construindo um projeto de cada vez.</sub>
+<sub>Desenvolvendo ideias de pouco em pouco e melhorando a cada dia.</sub>
 <br />
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,55:172554,100:0D1117&height=100&section=footer" />
 </div>
