@@ -1,6 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:172554,100:06B6D4&height=220&section=header&text=Saulo%20Filipe&fontSize=48&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=PYTHON%20%7C%20JAVASCRIPT%20%7C%20SQL&descSize=13&descAlignY=61&descColor=BAE6FD" />
+<img width="100%" src="./vagabond-inspired-banner.png" alt="Arte original em tinta, inspirada na atmosfera de Vagabond" />
+<br />
+<sub>Uma jornada de cada vez — no código e fora dele.</sub>
 
 ### Olá! Seja bem-vindo ao meu GitHub 👋
 
